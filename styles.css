@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+.navbar {
+    background-color: #ffffff;
+    height: 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+    color: rgb(4, 4, 4);
+    font-size: 18px;
+    font-weight: bold;
+    padding-left:10px;
+}
+
+/* Navigation links container */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    padding-right: 10px;
+    padding-bottom: 8px;
+}
+
+/* Links */
+.nav-links a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: #00bcd4;
+}
+
+/* Sticky effect */
+.sticky {
+  position: sticky;
+  top: 0;
+  padding: 0;
+  background-color: #fefdfd;
+}
+header {
+  margin-top: 5px;
+  margin-left:50px;
+}
+header p {
+  padding-left: 20px;
+}
+#intro{
+  margin-top:20px;
+}
+.container {
+  display: flex;
+  width: 100%;
+}
+
+.box1 {
+  flex: 5;
+  background: rgb(255, 255, 255);
+}
+
+.box2 {
+  flex: 14;
+  background: rgb(255, 255, 255);
+}
+#hobby {
+  text-decoration: underline;
+  font-weight: bold;
+  scroll-margin-top: 80px;
+}
+h2{
+  margin-top:20px;
+}
+#aaa a{
+  margin-left: 30px;
+}
+.my-div {
+  position: sticky;
+  top: 100px;
+  z-index: 100;
+}
